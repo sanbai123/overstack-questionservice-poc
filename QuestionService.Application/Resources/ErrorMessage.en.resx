@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+            
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="InternalServerError" xml:space="preserve">
+        <value>Internal server error</value>
+    </data>
+    <data name="UserNotFound" xml:space="preserve">
+        <value>User not found</value>
+    </data>
+    <data name="QuestionNotFound" xml:space="preserve">
+        <value>Question not found</value>
+    </data>
+    <data name="OperationForbidden" xml:space="preserve">
+        <value>Operation forbidden</value>
+    </data>
+    <data name="ValueCannotBeNullOrEmpty" xml:space="preserve">
+        <value>Value cannot be null or empty</value>
+    </data>
+    <data name="TooLowReputation" xml:space="preserve">
+        <value>Too low reputation</value>
+    </data>
+    <data name="VoteAlreadyGiven" xml:space="preserve">
+        <value>Vote already given</value>
+    </data>
+    <data name="TagsNotFound" xml:space="preserve">
+        <value>Tags not found</value>
+    </data>
+    <data name="TagNotFound" xml:space="preserve">
+        <value>Tag not found</value>
+    </data>
+    <data name="VoteNotFound" xml:space="preserve">
+        <value>Vote not found</value>
+    </data>
+    <data name="QuestionsNotFound" xml:space="preserve">
+        <value>Questions not found</value>
+    </data>
+    <data name="ViewNotFound" xml:space="preserve">
+        <value>View not found</value>
+    </data>
+    <data name="ViewsNotFound" xml:space="preserve">
+        <value>Views not found</value>
+    </data>
+    <data name="InvalidDataFormat" xml:space="preserve">
+        <value>Invalid data format</value>
+    </data>
+    <data name="VotesNotFound" xml:space="preserve">
+        <value>Votes not found</value>
+    </data>
+    <data name="TagAlreadyExists" xml:space="preserve">
+        <value>Tag already exists</value>
+    </data>
+    <data name="InvalidCacheDataFormat" xml:space="preserve">
+        <value>Received from cache data is of invalid format</value>
+    </data>
+    <data name="UsersNotFound" xml:space="preserve">
+        <value>Users not found</value>
+    </data>
+    <data name="InvalidPagination" xml:space="preserve">
+        <value>Pagination parameters are invalid</value>
+    </data>
+    <data name="VoteTypeNotFound" xml:space="preserve">
+        <value>Vote type not found</value>
+    </data>
+    <data name="VoteTypesNotFound" xml:space="preserve">
+        <value>Vote types not found</value>
+    </data>
+    <data name="InvalidTitle" xml:space="preserve">
+        <value>Question title is invalid</value>
+    </data>
+    <data name="InvalidBody" xml:space="preserve">
+        <value>Question body is invalid</value>
+    </data>
+    <data name="InvalidTags" xml:space="preserve">
+        <value>Question tags are invalid</value>
+    </data>
+    <data name="InvalidTagName" xml:space="preserve">
+        <value>Tag name is invalid</value>
+    </data>
+    <data name="InvalidTagDescription" xml:space="preserve">
+        <value>Tag description is invalid</value>
+    </data>
+    <data name="CannotVoteForOwnPost" xml:space="preserve">
+        <value>Сan't vote for your own post</value>
+    </data>
+    <data name="CollectionContainsNullElement" xml:space="preserve">
+        <value>'{0}' contains a null element.</value>
+    </data>
+    <data name="ConflictingPaginationArguments" xml:space="preserve">
+        <value>You must specify either '{0}' (optionally with '{1}'), without '{2}' and '{3}', or '{2}' (optionally with '{3}'), without '{0}' and '{1}'.</value>
+    </data>
+    <data name="InvalidCursorFormat" xml:space="preserve">
+        <value>'{0}' must be a valid base64 string.</value>
+    </data>
+    <data name="InvalidMinValue" xml:space="preserve">
+        <value>'{0}' must be greater than or equal to {1}.</value>
+    </data>
+    <data name="InvalidOrderDirection" xml:space="preserve">
+        <value>Order direction must be a valid enum value.</value>
+    </data>
+    <data name="InvalidRange" xml:space="preserve">
+        <value>'{0}' must be between 0 and {1}.</value>
+    </data>
+    <data name="OrderDirectionRequired" xml:space="preserve">
+        <value>Order direction must be specified.</value>
+    </data>
+    <data name="OrderFieldRequired" xml:space="preserve">
+        <value>Order field must not be empty.</value>
+    </data>
+    <data name="Required" xml:space="preserve">
+        <value>'{0}' must be provided.</value>
+    </data>
+    <data name="RequiredNonEmpty" xml:space="preserve">
+        <value>'{0}' must not be empty.</value>
+    </data>
+</root>

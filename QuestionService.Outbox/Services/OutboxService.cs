@@ -1,0 +1,22 @@
+using Newtonsoft.Json;
+using QuestionService.Outbox.Interfaces.Repository;
+using QuestionService.Outbox.Interfaces.Service;
+using QuestionService.Outbox.Messages;
+
+namespace QuestionService.Outbox.Services;
+
+public class OutboxService(IOutboxRepository outboxRepository) : IOutboxService
+{
+    public Task AddToOutboxAsync<T>(T message, CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(message);
+
+        var outboxMessage = new OutboxMessage
+        {
+            Type = typeof(T).FullName ?? typeof(T).Name,
+            Content = JsonConvert.SerializeObject(message)
+        };
+
+        return outboxRepository.AddAsync(outboxMessage, cancellationToken);
+    }
+}

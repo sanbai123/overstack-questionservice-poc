@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+            
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="InternalServerError" xml:space="preserve">
+        <value>Внутренняя ошибка сервера</value>
+    </data>
+    <data name="UserNotFound" xml:space="preserve">
+        <value>Пользователь не найден</value>
+    </data>
+    <data name="QuestionNotFound" xml:space="preserve">
+        <value>Вопрос не найден</value>
+    </data>
+    <data name="OperationForbidden" xml:space="preserve">
+        <value>Операция запрещена</value>
+    </data>
+    <data name="ValueCannotBeNullOrEmpty" xml:space="preserve">
+        <value>Значение не может быть нулевым или пустым</value>
+    </data>
+    <data name="TooLowReputation" xml:space="preserve">
+        <value>Репутация слишком малая</value>
+    </data>
+    <data name="VoteAlreadyGiven" xml:space="preserve">
+        <value>Голос уже дан</value>
+    </data>
+    <data name="TagsNotFound" xml:space="preserve">
+        <value>Тэги не найдены</value>
+    </data>
+    <data name="TagNotFound" xml:space="preserve">
+        <value>Тэг не найден</value>
+    </data>
+    <data name="VoteNotFound" xml:space="preserve">
+        <value>Голос не найден</value>
+    </data>
+    <data name="QuestionsNotFound" xml:space="preserve">
+        <value>Вопросы не найдены</value>
+    </data>
+    <data name="ViewNotFound" xml:space="preserve">
+        <value>Просмотр не найден</value>
+    </data>
+    <data name="ViewsNotFound" xml:space="preserve">
+        <value>Просмотры не найдены</value>
+    </data>
+    <data name="InvalidDataFormat" xml:space="preserve">
+        <value>Неверный формат данных</value>
+    </data>
+    <data name="VotesNotFound" xml:space="preserve">
+        <value>Голоса не найдены</value>
+    </data>
+    <data name="TagAlreadyExists" xml:space="preserve">
+        <value>Тэг уже существует</value>
+    </data>
+    <data name="InvalidCacheDataFormat" xml:space="preserve">
+        <value>Полученные из кэша данные неверного формата</value>
+    </data>
+    <data name="UsersNotFound" xml:space="preserve">
+        <value>Пользователи не найдены</value>
+    </data>
+    <data name="InvalidPagination" xml:space="preserve">
+        <value>Параметры пагинации невалидны</value>
+    </data>
+    <data name="VoteTypeNotFound" xml:space="preserve">
+        <value>Тип голоса не найден</value>
+    </data>
+    <data name="VoteTypesNotFound" xml:space="preserve">
+        <value>Типы голоса не найдены</value>
+    </data>
+    <data name="InvalidTitle" xml:space="preserve">
+        <value>Заголовок вопроса невалиден</value>
+    </data>
+    <data name="InvalidBody" xml:space="preserve">
+        <value>Тело вопроса невалидно</value>
+    </data>
+    <data name="InvalidTags" xml:space="preserve">
+        <value>Тэги вопроса невалидны</value>
+    </data>
+    <data name="InvalidTagName" xml:space="preserve">
+        <value>Неверное имя тэга</value>
+    </data>
+    <data name="InvalidTagDescription" xml:space="preserve">
+        <value>Неверное описание тэга</value>
+    </data>
+    <data name="CannotVoteForOwnPost" xml:space="preserve">
+        <value>Невозможно проголосовать за собственный пост</value>
+    </data>
+    <data name="CollectionContainsNullElement" xml:space="preserve">
+        <value>'{0}' содержит пустой элемент.</value>
+    </data>
+    <data name="ConflictingPaginationArguments" xml:space="preserve">
+        <value>Вы должны указать либо '{0}' (опционально с '{1}'), без '{2}' и '{3}', либо '{2}' (опционально с '{3}'), без '{0}' и '{1}'.</value>
+    </data>
+    <data name="InvalidCursorFormat" xml:space="preserve">
+        <value>'{0}' должен быть валидной строкой base64.</value>
+    </data>
+    <data name="InvalidMinValue" xml:space="preserve">
+        <value>'{0}' должен быть больше или равен {1}.</value>
+    </data>
+    <data name="InvalidOrderDirection" xml:space="preserve">
+        <value>Направление сортировки должно быть валидным значением перечисления.</value>
+    </data>
+    <data name="InvalidRange" xml:space="preserve">
+        <value>'{0}' должен быть в диапазоне от 0 до {1}.</value>
+    </data>
+    <data name="OrderDirectionRequired" xml:space="preserve">
+        <value>Направление сортировки должно быть указано.</value>
+    </data>
+    <data name="OrderFieldRequired" xml:space="preserve">
+        <value>Поле сортировки не должно быть пустым.</value>
+    </data>
+    <data name="Required" xml:space="preserve">
+        <value>'{0}' должен быть указан.</value>
+    </data>
+    <data name="RequiredNonEmpty" xml:space="preserve">
+        <value>'{0}' не должен быть пустым.</value>
+    </data>
+</root>
